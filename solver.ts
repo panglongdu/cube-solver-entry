@@ -98,16 +98,16 @@ export interface SolverOptions {
 }
 
 export const DEFAULT_OPTIONS: SolverOptions = {
-  maxPhase1Solutions: 200,
-  maxPhase1Extra: 50,
-  maxPhase1Extra2: 30,
-  maxPhase1Extra3: 20,
-  phase1NodeBudget: 3000000,
-  phase2NodeBudget: 3000000,
+  maxPhase1Solutions: 5000,
+  maxPhase1Extra: 1300,
+  maxPhase1Extra2: 800,
+  maxPhase1Extra3: 500,
+  phase1NodeBudget: 15000000,
+  phase2NodeBudget: 15000000,
   extraPassThreshold: 19,
   extra2Threshold: 20,
   extra3Threshold: 21,
-  globalNodeCap: 40000000,
+  globalNodeCap: 300000000,
 };
 
 export class TwoPhaseSolver {
